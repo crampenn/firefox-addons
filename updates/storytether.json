@@ -3,8 +3,8 @@
     "storytether@local": {
       "updates": [
         {
-          "version": "1.13",
-          "update_link": "https://github.com/crampenn/firefox-addons/releases/download/storytether-v1.13/storytether-1.13.xpi"
+          "version": "1.17",
+          "update_link": "https://github.com/crampenn/firefox-addons/releases/download/storytether-v1.17/storytether-1.17.xpi"
         }
       ]
     }
