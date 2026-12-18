@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "card-fx@local": {
+      "updates": [
+        {
+          "version": "1.0",
+          "update_link": "https://github.com/crampenn/firefox-addons/releases/download/card-fx-v1.0/card-fx-1.0.xpi"
+        }
+      ]
+    }
+  }
+}
