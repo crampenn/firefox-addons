@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "gtabase-favourites@local": {
+      "updates": [
+        {
+          "version": "1.0",
+          "update_link": "https://github.com/crampenn/firefox-addons/releases/download/gtabase-favourites-v1.0/gtabase-favourites-1.0.xpi"
+        }
+      ]
+    }
+  }
+}
